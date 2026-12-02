@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAVON OS
 
 Mijozlar, xodimlar, turpaketlar, aviachiptalar va takliflar uchun [savdo versiyasini o‘rnatish va tekshirish](docs/SAVDO.md).
@@ -55,3 +56,6 @@ Vercel’da yangi GitHub reposini import qiling, Next.js presetini tanlang, ikki
 - `lib/` — brauzer uchun Supabase klienti.
 - `supabase/migrations/` — jadvallar, cheklovlar va qator darajasidagi ruxsatlar.
 - [Texnik topshiriq, ekranlar xaritasi va sprint rejasi](docs/SRS.md) — joriy kesim va keyingi ishlarning qabul mezonlari.
+=======
+# ravon-os
+>>>>>>> 196f9c90261e69c2dda0e5d307a440cc57e12e0f
